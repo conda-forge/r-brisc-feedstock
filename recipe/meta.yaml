@@ -3,7 +3,7 @@
 
 package:
   name: r-brisc
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 59be51a6e50d2f784491f27058318d19ce74cc0899808cef2840c6e83a19b1de
 
 build:
-  number: 1
+  number: 2
   rpaths:
     - lib/R/lib/
     - lib/
